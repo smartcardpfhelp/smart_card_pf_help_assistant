@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <meta name="description" content="Smart Card & PF Help Assistant provides assistance with Aadhaar, PAN, Voter ID, PF services and Tamil Nadu Police Verification.">  <link rel="canonical" href="https://smart-card-pf-help.github.io/smart_card_pf_help_assistant/">  <title>Smart Card &amp; PF Help Assistant</title>
+  <style>
+    :root { --navy:#12345a; --blue:#1769aa; --pale:#eef5fb; --ink:#243447; --muted:#64748b; --line:#dbe5ef; --green:#16834a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:#f6f8fb; line-height:1.6; }
+    header { background:linear-gradient(135deg,#12345a,#1769aa); color:#fff; padding:42px 18px 36px; text-align:center; }
+    header h1 { margin:0 0 8px; font-size:clamp(26px,5vw,38px); letter-spacing:.3px; }
+    header p { margin:0; opacity:.92; font-size:16px; }
+    nav { background:#fff; border-bottom:1px solid var(--line); padding:12px 10px; text-align:center; position:sticky; top:0; z-index:5; }
+    nav a { color:var(--navy); text-decoration:none; font-weight:700; margin:0 10px; font-size:14px; }
+    .language-picker { display:inline-flex; align-items:center; gap:8px; color:var(--navy); font-size:14px; margin:4px 10px; }
+    .language-picker[hidden] { display:none; }
+    .language-picker select { font:inherit; color:inherit; background:#fff; border:1px solid var(--muted); border-radius:6px; padding:6px 8px; min-height:36px; }
+    main [id] { scroll-margin-top:110px; }
+    main { max-width:1000px; margin:28px auto; padding:0 16px 40px; }
+    .intro { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; margin-bottom:24px; }
+    h2 { color:var(--navy); margin:0 0 16px; font-size:25px; }
+    h3 { color:var(--blue); margin:22px 0 8px; font-size:19px; }
+    .service { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; margin:18px 0; box-shadow:0 3px 12px rgba(20,50,80,.04); }
+    .service > h2 { border-bottom:1px solid var(--line); padding-bottom:12px; }
+    .subservice { background:var(--pale); border-radius:10px; padding:16px 18px; margin-top:18px; }
+    ol { padding-left:24px; margin:8px 0 14px; }
+    li { padding:2px 0; }
+    .charges { background:#f0f8f3; border-left:4px solid var(--green); padding:12px 15px; border-radius:7px; margin-top:12px; }
+    .charges p { margin:3px 0; }
+    .total { font-weight:700; color:#12643a; font-size:17px; }
+    .contact { text-align:center; background:#eaf3fb; border:1px solid #cfe0ef; border-radius:14px; padding:24px; margin-top:28px; }
+    .contact strong { overflow-wrap:anywhere; }
+    .chat-button { display:inline-block; padding:12px 20px; border-radius:8px; background:#12643a; color:#fff; font-weight:700; text-decoration:none; }
+    .chat-button:hover { background:#0d4d2c; }
+    .chat-button:focus-visible { outline:2px solid var(--navy); outline-offset:3px; }
+    .notice { background:#fff8e6; border:1px solid #e7cf92; border-radius:14px; padding:20px; margin-top:24px; }
+    footer { text-align:center; padding:20px; background:#102b49; color:#dce8f4; font-size:13px; }
+    @media(max-width:600px) { nav { position:static; } main [id] { scroll-margin-top:12px; } nav a { display:inline-block; margin:4px 7px; } .service { padding:17px; } }
+  </style>
+</head>
+<body>
+<header>
+  <h1 data-i18n="brand">SMART CARD &amp; PF HELP ASSISTANT</h1>
+  <p data-i18n="tagline">Assistance for Aadhaar, PAN, Voter ID, PF Services and Police Verification</p>
+</header>
+<nav>
+  <a href="#services" data-i18n="services">Our Services</a>
+  <a href="#documents" data-i18n="documents">Documents Required</a>
+  <a href="#contact" data-i18n="contactNav">Contact</a>
+  <label class="language-picker">
+    <span data-i18n="language">Website language</span>
+    <select id="site-language">
+      <option value="en" lang="en">English</option>
+      <option value="hi" lang="hi">हिन्दी</option>
+      <option value="ta" lang="ta">தமிழ்</option>
+    </select>
+  </label>
+</nav>
+
+<main>
+  <section class="intro" id="services">
+    <h2 data-i18n="services">Our Services</h2>
+    <p data-i18n="intro">We provide assistance with Aadhaar Card address changes, PAN Card applications and corrections, Voter ID applications, PF activities and Tamil Nadu Police Verification.</p>
+  </section>
+
+  <section id="documents">
+    <h2 data-i18n="documents">Documents Required</h2>
+
+    <article class="service">
+      <h2 data-i18n="aadhaarAddress">1. Aadhaar Card – Address Change</h2>
+      <h3 data-i18n="documents">Documents Required</h3>
+      <ol>
+        <li data-i18n="electricityBill">Electricity Bill (not older than 3 months).</li>
+        <li data-i18n="gasBill">Gas Bill (not older than 3 months).</li>
+        <li data-i18n="voterCard">Voter ID Card.</li>
+        <li data-i18n="rationCard">Ration Card.</li>
+        <li data-i18n="casteCertificate">Caste Certificate.</li>
+        <li data-i18n="passport">Passport.</li>
+        <li data-i18n="waterBill">Water Bill.</li>
+        <li data-i18n="otpTwice">OTP verification may be required 2 times during the process.</li>
+        <li data-i18n="aadhaarFee">Application Fee: ₹75.</li>
+        <li data-i18n="aadhaarCharge">Our Service Charge: ₹75.</li>
+      </ol>
+      <div class="charges"><p class="total" data-i18n="aadhaarTotal">Total Charges: ₹150.</p></div>
+    </article>
+
+    <article class="service">
+      <h2 data-i18n="panApply">2. PAN Card – Apply or Correction</h2>
+      <h3 data-i18n="documents">Documents Required</h3>
+      <ol>
+        <li data-i18n="photo">Passport-size photo or normal photo.</li>
+        <li data-i18n="signature">Signature on white paper or normal paper.</li>
+        <li data-i18n="email">Email ID.</li>
+        <li data-i18n="mobile">Mobile Number.</li>
+        <li data-i18n="aadhaarPdf">Aadhaar Card (PDF or normal photo).</li>
+        <li data-i18n="panProof">Voter ID (PDF or photo) OR Birth Certificate (PDF or photo) OR Passport (PDF or photo).</li>
+        <li data-i18n="otpPan">OTP verification may be required 5 or 6 times during the process.</li>
+        <li data-i18n="panFee">Application Fee: ₹106.90.</li>
+        <li data-i18n="panCharge">Our Service Charge: ₹194.</li>
+      </ol>
+      <div class="charges"><p class="total" data-i18n="panTotal">Total Charges: ₹300.</p></div>
+
+      <div class="subservice">
+        <h3 data-i18n="panFind">PAN Card – Find/Search</h3>
+        <p><strong data-i18n="documents">Documents Required</strong></p>
+        <li data-i18n="aadhaarPhoto">Aadhaar Card (photo).</li>
+        <div class="charges"><p><strong data-i18n="charge200">Our Service Charge: ₹200.</strong></p></div>
+      </div>
+    </article>
+
+    <article class="service">
+      <h2 data-i18n="voterApply">3. Voter ID Card – Apply</h2>
+      <h3 data-i18n="documents">Documents Required</h3>
+      <ol>
+        <li data-i18n="photo">Passport-size photo or normal photo.</li>
+        <li data-i18n="aadhaarPdf">Aadhaar Card (PDF or normal photo).</li>
+        <li data-i18n="email">Email ID.</li>
+        <li data-i18n="mobile">Mobile Number.</li>
+        <li data-i18n="fatherVoter">Father's Voter ID (photo).</li>
+        <li data-i18n="motherVoter">Mother's Voter ID (photo).</li>
+        <li data-i18n="otpThrice">OTP verification may be required 3 times during the process.</li>
+        <li data-i18n="charge300">Our Service Charge: ₹300.</li>
+      </ol>
+      <div class="charges"><p class="total" data-i18n="voterTotal">Total Charges: ₹300.</p></div>
+    </article>
+
+    <div class="subservice">
+  <h3 data-i18n="voterCorrection">Voter ID Card – Correction</h3>
+
+  <p><strong data-i18n="documents">Documents Required</strong></p>
+
+  <ol>
+    <li data-i18n="voterDoc1">Voter ID Card (photo).</li>
+    <li data-i18n="voterDoc2">Mobile Number.</li>
+    <li data-i18n="voterDoc3">Aadhaar Card (photo).</li>
+  </ol>
+
+  <div class="charges">
+    <p><strong data-i18n="voterCharge">Our Service Charge: ₹200.</strong></p>
+  </div>
+    </div>
+
+    <article class="service">
+      <h2 data-i18n="pfApply">4. PF Applying Activity</h2>
+      <h3 data-i18n="documents">Documents Required</h3>
+      <ol>
+        <li data-i18n="uan">UAN Number.</li>
+        <li data-i18n="aadhaarPhoto">Aadhaar Card (photo).</li>
+        <li data-i18n="panPhoto">PAN Card (photo).</li>
+        <li data-i18n="bankProof">Bank Passbook (photo) or Cheque (photo).</li>
+        <li data-i18n="mobile">Mobile Number.</li>
+        <li data-i18n="otpThrice">OTP verification may be required 3 times during the process.</li>
+      </ol>
+      <div class="charges"><p><strong data-i18n="charge200">Our Service Charge: ₹200.</strong></p></div>
+
+      <div class="subservice">
+        <h3 data-i18n="pfClaim">PF Claim – Documents Required</h3>
+        <ol>
+          <li data-i18n="uan">UAN Number.</li>
+          <li data-i18n="uanPassword">UAN password.</li>
+          <li data-i18n="aadhaarPhoto">Aadhaar Card (photo).</li>
+          <li data-i18n="bankProof">Bank Passbook (photo) or Cheque (photo).</li>
+          <li data-i18n="otpTwice">OTP verification may be required 2 times during the process.</li>
+          <li data-i18n="pfAdvanceTiming">For PF Advance: The amount may be credited automatically within 5, 10, 15, or 23 working days.</li>
+          <li data-i18n="pfSettlementTiming">For PF Full Settlement and Pension: 30 working days.</li>
+        </ol>
+        <h3 data-i18n="pfSettlement">Applying for Advance or Full Settlement</h3>
+        <div class="charges"><p><strong data-i18n="pfClaimCharge">Service Charge: ₹300 for every ₹10,000 PF claim amount.</strong></p></div>
+      </div>
+
+      <div class="subservice">
+        <h3 data-i18n="pfTransfer">PF Transfer – Documents Required</h3>
+        <ol>
+          <li data-i18n="uan">UAN Number.</li>
+          <li data-i18n="uanPassword">UAN password.</li>
+          <li data-i18n="aadhaarPhoto">Aadhaar Card (photo).</li>
+          <li data-i18n="otpTransfer">OTP verification may be required once during the PF transfer process.</li>
+          <li data-i18n="otpExit">For Exit Date Update: OTP verification may be required for each company you have worked for.</li>
+        </ol>
+      <div class="charges"><p><strong data-i18n="charge200">Our Service Charge: ₹200.</strong></p></div>
+    </article>
+
+    <article class="service">
+      <h2 data-i18n="police">5. Tamil Nadu Police Verification</h2>
+      <h3 data-i18n="documents">Documents Required</h3>
+      <ol>
+        <li data-i18n="photo">Passport-size photo or normal photo.</li>
+        <li data-i18n="fatherName">Father's name.</li>
+        <li data-i18n="motherName">Mother's name.</li>
+        <li data-i18n="birthCity">City of birth.</li>
+        <li data-i18n="religion">Religion.</li>
+        <li data-i18n="caste">Caste.</li>
+        <li data-i18n="community">Community.</li>
+        <li data-i18n="aadhaarCard">Aadhaar Card.</li>
+        <li data-i18n="yearsAtAddress">How many years have you been staying at the Aadhaar Card address?</li>
+        <li data-i18n="email">Email ID.</li>
+        <li data-i18n="mobile">Mobile Number.</li>
+        <li data-i18n="otpTwice">OTP verification may be required 2 times during the process.</li>
+        <li data-i18n="policeFee">Application Fee: ₹500.</li>
+        <li data-i18n="charge300">Our Service Charge: ₹300.</li>
+      </ol>
+      <div class="charges"><p class="total" data-i18n="policeTotal">Total Charges: ₹800.</p></div>
+    </article>
+
+  </section>
+
+  <section class="notice" aria-labelledby="notice-heading">
+    <h2 id="notice-heading" data-i18n="notice">Important Notice</h2>
+    <p data-i18n="independent">We are an independent assistance service, not a government agency. Use official portals for applications and payments.</p>
+    <p data-i18n="safety">We can assist customers in English, Hindi and Tamil.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 data-i18n="contact">Contact Us</h2>
+    <p data-i18n="contactIntro">For general questions about our services, contact us on WhatsApp.</p>
+    <p><strong dir="ltr">@SMART_CARD_PF_HELP</strong></p>
+    <a class="chat-button" href="https://wa.me/918290084821" data-i18n="chatOnWhatsApp">Chat on WhatsApp</a>
+  </section>
+</main>
+<footer>© Smart Card &amp; PF Help Assistant</footer>
+<script>
+  (() => {
+    const translations = {
+      brand: ["स्मार्ट कार्ड और पीएफ सहायता केंद्र", "ஸ்மார்ட் கார்டு மற்றும் பிஎஃப் உதவி மையம்"],
+      language: ["वेबसाइट की भाषा","இணையதள மொழி"],
+      tagline: ["आधार, पैन, मतदाता पहचान पत्र, पीएफ सेवाओं और पुलिस सत्यापन में सहायता","ஆதார், பான், வாக்காளர் அடையாள அட்டை, பிஎஃப் சேவைகள் மற்றும் காவல்துறை சரிபார்ப்புக்கான உதவி"],
+      services: ["हमारी सेवाएँ","எங்கள் சேவைகள்"],
+      documents: ["आवश्यक दस्तावेज़","தேவையான ஆவணங்கள்"],
+      contactNav: ["संपर्क","தொடர்பு"],
+      intro: ["हम आधार कार्ड का पता बदलने, पैन कार्ड आवेदन और सुधार, मतदाता पहचान पत्र आवेदन, पीएफ से जुड़े काम और तमिलनाडु पुलिस सत्यापन में सहायता करते हैं।","ஆதார் அட்டை முகவரி மாற்றம், பான் அட்டை விண்ணப்பம் மற்றும் திருத்தம், வாக்காளர் அடையாள அட்டை விண்ணப்பம், பிஎஃப் பணிகள் மற்றும் தமிழ்நாடு காவல்துறை சரிபார்ப்புக்கு உதவுகிறோம்."],
+      aadhaarAddress: ["1. आधार कार्ड – पता बदलना","1. ஆதார் அட்டை – முகவரி மாற்றம்"],
+      electricityBill: ["बिजली का बिल (3 महीने से अधिक पुराना न हो)।","மின் கட்டண ரசீது (3 மாதங்களுக்கு மேல் பழையதாக இருக்கக்கூடாது)."],
+      gasBill: ["गैस का बिल (3 महीने से अधिक पुराना न हो)।","எரிவாயு கட்டண ரசீது (3 மாதங்களுக்கு மேல் பழையதாக இருக்கக்கூடாது)."],
+      voterCard: ["मतदाता पहचान पत्र।","வாக்காளர் அடையாள அட்டை."],
+      rationCard: ["राशन कार्ड।","குடும்ப அட்டை."],
+      casteCertificate: ["जाति प्रमाणपत्र।","சாதிச் சான்றிதழ்."],
+      passport: ["पासपोर्ट।","கடவுச்சீட்டு."],
+      waterBill: ["पानी का बिल।","குடிநீர் கட்டண ரசீது."],
+      otpTwice: ["प्रक्रिया के दौरान 2 बार ओटीपी सत्यापन की ज़रूरत पड़ सकती है।","செயல்முறையின்போது 2 முறை OTP சரிபார்ப்பு தேவைப்படலாம்."],
+      aadhaarFee: ["आवेदन शुल्क: ₹75।","விண்ணப்பக் கட்டணம்: ₹75."],
+      aadhaarCharge: ["हमारा सेवा शुल्क: ₹75।","எங்கள் சேவைக் கட்டணம்: ₹75."],
+      aadhaarTotal: ["कुल शुल्क: ₹150।","மொத்தக் கட்டணம்: ₹150."],
+      panApply: ["2. पैन कार्ड – आवेदन या सुधार","2. பான் அட்டை – விண்ணப்பம் அல்லது திருத்தம்"],
+      photo: ["पासपोर्ट आकार की या सामान्य फ़ोटो।","கடவுச்சீட்டு அளவிலான படம் அல்லது சாதாரணப் படம்."],
+      signature: ["सफ़ेद या साधारण कागज़ पर हस्ताक्षर।","வெள்ளைத் தாள் அல்லது சாதாரணத் தாளில் கையொப்பம்."],
+      email: ["ईमेल पता।","மின்னஞ்சல் முகவரி."],
+      mobile: ["मोबाइल नंबर।","கைபேசி எண்."],
+      aadhaarPdf: ["आधार कार्ड (PDF या सामान्य फ़ोटो)।","ஆதார் அட்டை (PDF அல்லது சாதாரணப் படம்)."],
+      panProof: ["मतदाता पहचान पत्र (PDF या फ़ोटो) या जन्म प्रमाणपत्र (PDF या फ़ोटो) या पासपोर्ट (PDF या फ़ोटो)।","வாக்காளர் அடையாள அட்டை (PDF அல்லது படம்), அல்லது பிறப்புச் சான்றிதழ் (PDF அல்லது படம்), அல்லது கடவுச்சீட்டு (PDF அல்லது படம்)."],
+      otpPan: ["प्रक्रिया के दौरान 5 या 6 बार ओटीपी सत्यापन की ज़रूरत पड़ सकती है।","செயல்முறையின்போது 5 அல்லது 6 முறை OTP சரிபார்ப்பு தேவைப்படலாம்."],
+      panFee: ["आवेदन शुल्क: ₹106.90।","விண்ணப்பக் கட்டணம்: ₹106.90."],
+      panCharge: ["हमारा सेवा शुल्क: ₹194।","எங்கள் சேவைக் கட்டணம்: ₹194."],
+      panTotal: ["कुल शुल्क: केवल ₹300।","மொத்தக் கட்டணம்: ₹300 மட்டுமே."],
+      panFind: ["पैन कार्ड – खोजें","பான் அட்டை – தேடுதல்"],
+      onlyAadhaar: ["केवल आधार कार्ड (फ़ोटो)।","ஆதார் அட்டை (படம்) மட்டும்."],
+      charge200: ["हमारा सेवा शुल्क: ₹200।","எங்கள் சேவைக் கட்டணம்: ₹200."],
+      voterApply: ["3. मतदाता पहचान पत्र – आवेदन","3. வாக்காளர் அடையாள அட்டை – விண்ணப்பம்"],
+      fatherVoter: ["पिता का मतदाता पहचान पत्र (फ़ोटो)।","தந்தையின் வாக்காளர் அடையாள அட்டை (படம்)."],
+      motherVoter: ["माता का मतदाता पहचान पत्र (फ़ोटो)।","தாயின் வாக்காளர் அடையாள அட்டை (படம்)."],
+      otpThrice: ["प्रक्रिया के दौरान 3 बार ओटीपी सत्यापन की ज़रूरत पड़ सकती है।","செயல்முறையின்போது 3 முறை OTP சரிபார்ப்பு தேவைப்படலாம்."],
+      charge300: ["हमारा सेवा शुल्क: ₹300।","எங்கள் சேவைக் கட்டணம்: ₹300."],
+      voterTotal: ["कुल शुल्क: ₹300।","மொத்தக் கட்டணம்: ₹300."],
+      voterCorrection: ["वोटर आईडी कार्ड – सुधार", "வாக்காளர் அடையாள அட்டை – திருத்தம்"],
+voterDoc1: ["वोटर आईडी कार्ड (फोटो)", "வாக்காளர் அடையாள அட்டை (புகைப்படம்)"],
+voterDoc2: ["मोबाइल नंबर", "மொபைல் எண்"],
+voterDoc3: ["आधार कार्ड (फोटो)", "ஆதார் அட்டை (புகைப்படம்)"],
+voterCharge: ["हमारा सेवा शुल्क: ₹200", "எங்கள் சேவைக் கட்டணம்: ₹200"],
+      pfApply: ["4. पीएफ आवेदन से जुड़े काम","4. பிஎஃப் விண்ணப்பப் பணிகள்"],
+      uan: ["यूएएन नंबर।","UAN எண்."],
+      aadhaarPhoto: ["आधार कार्ड (फ़ोटो)।","ஆதார் அட்டை (படம்)."],
+      panPhoto: ["पैन कार्ड (फ़ोटो)।","பான் அட்டை (படம்)."],
+      bankProof: ["बैंक पासबुक (फ़ोटो) या चेक (फ़ोटो)।","வங்கிக் கணக்குப் புத்தகம் (படம்) அல்லது காசோலை (படம்)."],
+      pfClaim: ["पीएफ दावा – आवश्यक दस्तावेज़","பிஎஃப் கோரிக்கை – தேவையான ஆவணங்கள்"],
+      uanPassword: ["यूएएन पासवर्ड","UAN கடவுச்சொல்."],
+      pfAdvanceTiming: ["पीएफ अग्रिम: राशि 5, 10, 15 या 23 कार्यदिवसों में अपने आप खाते में जमा हो सकती है।","பிஎஃப் முன்பணம்: 5, 10, 15 அல்லது 23 வேலை நாட்களுக்குள் தொகை தானாகக் கணக்கில் வரவு வைக்கப்படலாம்."],
+      pfSettlementTiming: ["पीएफ का पूर्ण निपटान और पेंशन: 30 कार्यदिवस।","பிஎஃப் முழுத் தீர்வு மற்றும் ஓய்வூதியம்: 30 வேலை நாட்கள்."],
+      pfSettlement: ["अग्रिम या पूर्ण निपटान के लिए आवेदन","முன்பணம் அல்லது முழுத் தீர்வுக்கு விண்ணப்பித்தல்"],
+      pfClaimCharge: ["सेवा शुल्क: पीएफ दावे की राशि में हर ₹10,000 पर ₹300।","சேவைக் கட்டணம்: பிஎஃப் கோரிக்கையில் ஒவ்வொரு ₹10,000-க்கும் ₹300."],
+      pfTransfer: ["पीएफ ट्रांसफ़र – आवश्यक दस्तावेज़","பிஎஃப் மாற்றம் – தேவையான ஆவணங்கள்"],
+      otpTransfer: ["पीएफ ट्रांसफ़र के दौरान एक बार ओटीपी सत्यापन की ज़रूरत पड़ सकती है।","பிஎஃப் மாற்றச் செயல்முறையின்போது ஒருமுறை OTP சரிபார்ப்பு தேவைப்படலாம்."],
+      otpExit: ["नौकरी छोड़ने की तारीख अपडेट करने के लिए: आपने जिन कंपनियों में काम किया है, उनमें से हर एक के लिए ओटीपी सत्यापन की ज़रूरत पड़ सकती है।","பணிவிலகல் தேதியைப் புதுப்பிக்க: நீங்கள் பணியாற்றிய ஒவ்வொரு நிறுவனத்திற்கும் OTP சரிபார்ப்பு தேவைப்படலாம்."],
+      police: ["5. तमिलनाडु पुलिस सत्यापन","5. தமிழ்நாடு காவல்துறை சரிபார்ப்பு"],
+      fatherName: ["पिता का नाम।","தந்தையின் பெயர்."],
+      motherName: ["माता का नाम।","தாயின் பெயர்."],
+      birthCity: ["जन्म का शहर।","பிறந்த நகரம்."],
+      religion: ["धर्म।","மதம்."],
+      caste: ["जाति।","சாதி."],
+      community: ["समुदाय।","சமூகம்."],
+      aadhaarCard: ["आधार कार्ड।","ஆதார் அட்டை."],
+      yearsAtAddress: ["आप आधार कार्ड पर दिए गए पते पर कितने वर्षों से रह रहे हैं?","ஆதார் அட்டையில் உள்ள முகவரியில் நீங்கள் எத்தனை ஆண்டுகளாக வசிக்கிறீர்கள்?"],
+      policeFee: ["आवेदन शुल्क: ₹500।","விண்ணப்பக் கட்டணம்: ₹500."],
+      policeTotal: ["कुल शुल्क: ₹800।","மொத்தக் கட்டணம்: ₹800."],
+      notice: ["महत्वपूर्ण सूचना","முக்கிய அறிவிப்பு"],
+      independent: ["हम एक स्वतंत्र सहायता सेवा हैं, सरकारी संस्था नहीं। आवेदन और भुगतान के लिए आधिकारिक पोर्टल का उपयोग करें।","நாங்கள் ஓர் சுயாதீன உதவிச் சேவை; அரசு அமைப்பு அல்ல. விண்ணப்பங்களுக்கும் கட்டணங்களுக்கும் அதிகாரப்பூர்வ தளங்களைப் பயன்படுத்துங்கள்."],
+      safety: [
+  "हम ग्राहकों को अंग्रेज़ी, हिंदी और तमिल में सहायता प्रदान कर सकते हैं।",
+  "ஆங்கிலம், இந்தி மற்றும் தமிழ் மொழிகளில் வாடிக்கையாளர்களுக்கு உதவ முடியும்."
+],
+      contactIntro: ["हमारी सेवाओं से जुड़े सामान्य सवालों के लिए व्हाट्सऐप पर हमसे संपर्क करें।","எங்கள் சேவைகள் குறித்த பொதுவான கேள்விகளுக்கு வாட்ஸ்அப் மூலம் எங்களைத் தொடர்புகொள்ளுங்கள்."],
+      chatOnWhatsApp: ["व्हाट्सऐप पर चैट करें","வாட்ஸ்அப்பில் உரையாடுங்கள்"]
+    };
+        const languageSelect = document.querySelector('#site-language');
+
+    const localizedText = [...document.querySelectorAll('[data-i18n]')].map((element) => ({
+      element,
+      english: element.textContent,
+      translations: translations[element.dataset.i18n],
+    }));
+
+    function setLanguage(language) {
+      document.documentElement.lang =
+        language === 'hi' ? 'hi-IN' :
+        language === 'ta' ? 'ta-IN' : 'en-IN';
+
+      for (const { element, english, translations: labels } of localizedText) {
+        if (language === 'en') {
+          element.textContent = english;
+        } else if (labels) {
+          element.textContent = labels[language === 'hi' ? 0 : 1];
+        }
+      }
+    }
+
+    languageSelect.addEventListener('change', () => {
+      setLanguage(languageSelect.value);
+    });
+
+    setLanguage(languageSelect.value);
+  })();
+</script>
